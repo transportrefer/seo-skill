@@ -5,6 +5,10 @@
   </picture>
 </p>
 
+*SEO's of the web! the original author deleted the https://github.com/iannuttall/seo
+but fear no more! The original repo, dated just before its deletion on 23
+December, 2026, is preserved!*
+
 # Fix Your SEO And Win Customers From Google, ChatGPT And Claude
 
 [![npm](https://img.shields.io/npm/v/seo?style=flat-square)](https://www.npmjs.com/package/seo)
